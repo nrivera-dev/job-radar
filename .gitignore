@@ -1,0 +1,19 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated SQLite databases, logs & reports
+data/
+output/
+*.db
+*.sqlite
+*.xlsx
+*.csv
+*.ics
+
+# Environment secrets
+.env
+.env.*
